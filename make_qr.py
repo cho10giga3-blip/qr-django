@@ -1,7 +1,7 @@
 import qrcode
 
-url = "http://172.16.3.11:8000/q/"
+url = "https://qr-django-pezy.onrender.com/q/"
 img = qrcode.make(url)
-img.save("my_qr.png")
+img.save("public_qr.png")
 
-print("saved:", url)
+print("QR created:", url)
